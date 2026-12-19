@@ -64,6 +64,7 @@ I enjoy turning ideas into real-world applications and improving my skills one p
 ## 🤝 Connect With Me
 
 - LinkedIn: www.linkedin.com/in/benjamin-ing
+- Personal Site: www.ingthing.co.uk
 
 ---
 
