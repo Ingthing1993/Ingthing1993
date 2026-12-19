@@ -16,10 +16,9 @@ I enjoy turning ideas into real-world applications and improving my skills one p
 ## 🧠 About Me
 
 - 💻 Passionate about full-stack development
-- ⚽ Football fan — Inter Milan supporter
+- ⚽ Football fan — Southend United and Interista
 - 🏏 Cricket enthusiast
 - 📚 Avid book reader
-- 🍩 The Simpsons fan
 - 🇮🇹 Parlo un po’ di italiano
 
 ---
@@ -33,7 +32,7 @@ I enjoy turning ideas into real-world applications and improving my skills one p
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 2027 Goals
 
 - Contribute to open-source
 - Build and deploy production-ready projects
