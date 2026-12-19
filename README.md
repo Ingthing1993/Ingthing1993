@@ -1,4 +1,4 @@
-# Hi, I'm Benjamin 
+# Hi, I'm Benjamin aka 'Ingthing'
 
 ### 🚀 Aspiring Full-Stack Developer
 
